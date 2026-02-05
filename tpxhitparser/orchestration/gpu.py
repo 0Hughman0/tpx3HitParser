@@ -4,11 +4,11 @@ import signal
 from multiprocessing import Process
 import queue
 
-import events
-import clusters
+from .. import events
+from .. import clusters
 import numpy as np
 
-from lib.constants import EVENTS_CHUNK_SIZE, dt_clusters
+from ..lib.constants import EVENTS_CHUNK_SIZE, dt_clusters
 
 
 class Gpu(Process):

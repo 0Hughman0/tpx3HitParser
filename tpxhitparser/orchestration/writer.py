@@ -2,7 +2,8 @@ import logging
 import queue
 import signal
 from multiprocessing import Process
-import lib
+
+from .. import lib
 
 
 class Writer(Process):

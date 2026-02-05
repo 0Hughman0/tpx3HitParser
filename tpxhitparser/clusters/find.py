@@ -1,10 +1,12 @@
-import lib
 import logging
 
-from clusters.clfind import clfind
-from lib.constants import *
 import numpy as np
 import scipy.sparse
+
+
+from .. import lib
+from ..clusters.clfind import clfind
+from ..lib.constants import *
 
 logger = logging.getLogger('root')
 

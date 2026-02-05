@@ -9,11 +9,11 @@ import logging
 
 from tqdm import tqdm
 
-import tpx3format
-from lib.constants import TOT_CORRECTION_SHAPE
-from orchestration.gpu import Gpu
-from orchestration.worker import Worker
-from orchestration.writer import Writer
+from .. import tpx3format
+from ..lib.constants import TOT_CORRECTION_SHAPE
+from .gpu import Gpu
+from .worker import Worker
+from .writer import Writer
 
 
 class Orchestrator:

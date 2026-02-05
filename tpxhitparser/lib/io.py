@@ -3,12 +3,14 @@ import os
 
 import datetime
 import h5py
-import lib
-import tpx3format
-from lib import constants
 
-import clusters
-import events as ev
+from .. import clusters
+from .. import events as ev
+from .. import tpx3format
+
+from . import constants
+from .misc import minimal_ext_cmd
+
 
 logger = logging.getLogger('root')
 
@@ -45,7 +47,7 @@ class io:
     @staticmethod
     def git_version():
         try:
-            out = lib.minimal_ext_cmd(['git', 'rev-parse', 'HEAD'])
+            out = minimal_ext_cmd(['git', 'rev-parse', 'HEAD'])
             git_revision = out.strip().decode('ascii')
 
             if git_revision == "":

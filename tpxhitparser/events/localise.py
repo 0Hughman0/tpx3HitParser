@@ -1,11 +1,13 @@
 import logging
 import random
-from scipy import ndimage
 
-import tpx3format
-from lib.exceptions import UserConfigException
-from lib.constants import *
+from scipy import ndimage
 import numpy as np
+
+from .. import tpx3format
+from ..lib.exceptions import UserConfigException
+from ..lib.constants import *
+
 
 logger = logging.getLogger('root')
 

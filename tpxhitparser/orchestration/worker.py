@@ -4,10 +4,10 @@ from multiprocessing import Process
 import queue
 import numpy
 
-import clusters
-import events
-import tpx3format
-from lib.constants import TOT_CORRECTION_SHAPE
+from .. import clusters
+from .. import events
+from .. import tpx3format
+from ..lib.constants import TOT_CORRECTION_SHAPE
 
 
 class Worker(Process):

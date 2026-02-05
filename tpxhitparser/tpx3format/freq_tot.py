@@ -2,7 +2,7 @@ import logging
 import multiprocessing
 import numpy as np
 from tqdm import tqdm
-import lib
+from .. import lib
 
 logger = logging.getLogger('root')
 
